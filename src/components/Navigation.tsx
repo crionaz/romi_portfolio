@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { Menu, X, BookOpen, Camera, Palette, PenTool, Sparkles } from 'lucide-react'
+import { Menu, X, BookOpen, Camera, Palette, PenTool, Sparkles, Mic } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
 
 const Navigation = () => {
@@ -15,6 +15,7 @@ const Navigation = () => {
     { name: 'ROMI', href: '/', icon: Sparkles },
     { name: 'Books', href: '/books', icon: BookOpen },
     { name: 'Articles', href: '/articles', icon: PenTool },
+    { name: 'Podcasts', href: '/podcasts', icon: Mic },
     { name: 'Photography', href: '/photography', icon: Camera },
     { name: 'My Stuffs', href: '/my-stuffs', icon: Palette },
   ]
@@ -54,10 +55,25 @@ const Navigation = () => {
             <Link href="/" className="relative group">
               <div className="flex items-center space-x-3">
                 <div className="relative">
-                  <div className="w-12 h-12 bg-gradient-to-br from-primary-600 via-primary-500 to-primary-400 rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300">
-                    <span className="text-white font-bold text-xl">RC</span>
+                  {/* Luxury RC Logo */}
+                  <div className="relative w-14 h-14 bg-gradient-to-br from-neutral-900 via-neutral-800 to-neutral-700 rounded-2xl flex items-center justify-center shadow-2xl group-hover:shadow-3xl transition-all duration-500 border border-neutral-800/50">
+                    {/* Inner glow effect */}
+                    <div className="absolute inset-0 bg-gradient-to-br from-neutral-700/20 via-transparent to-neutral-900/40 rounded-2xl"></div>
+                    
+                    {/* RC Text with luxury styling */}
+                    <span className="relative text-white font-black text-2xl tracking-tighter luxury-font luxury-shadow">
+                      RC
+                    </span>
+                    
+                    {/* Subtle highlight */}
+                    <div className="absolute top-2 left-3 w-2 h-2 bg-gradient-to-br from-white/30 to-transparent rounded-full blur-sm"></div>
                   </div>
-                  <div className="absolute -top-1 -right-1 w-4 h-4 bg-gradient-to-br from-orange-400 to-pink-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  
+                  {/* Floating accent dot */}
+                  <div className="absolute -top-1 -right-1 w-4 h-4 bg-gradient-to-br from-amber-400 via-orange-500 to-red-500 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-500 shadow-lg"></div>
+                  
+                  {/* Subtle outer glow on hover */}
+                  <div className="absolute inset-0 bg-gradient-to-br from-neutral-600/20 to-transparent rounded-2xl scale-110 opacity-0 group-hover:opacity-100 transition-all duration-500 blur-sm"></div>
                 </div>
                 <div className="hidden sm:block">
                   <h1 className="text-2xl font-bold bg-gradient-to-r from-neutral-900 via-neutral-700 to-neutral-600 bg-clip-text text-transparent">
@@ -114,7 +130,7 @@ const Navigation = () => {
           {/* CTA Button */}
           <div className="hidden md:flex items-center space-x-4">
             <motion.a
-              href="mailto:romi@example.com"
+              href="mailto:romichugh@gmail.com"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="bg-gradient-to-r from-primary-600 to-primary-700 text-white px-6 py-3 rounded-xl font-medium shadow-lg hover:shadow-xl transition-all duration-300 hover:from-primary-700 hover:to-primary-700"
@@ -181,7 +197,7 @@ const Navigation = () => {
                   className="pt-4 border-t border-neutral-200/50"
                 >
                   <a
-                    href="mailto:romi@example.com"
+                    href="mailto:romichugh@gmail.com"
                     className="flex items-center justify-center bg-gradient-to-r from-primary-600 to-primary-700 text-white px-4 py-3 rounded-xl font-medium"
                     onClick={() => setIsOpen(false)}
                   >

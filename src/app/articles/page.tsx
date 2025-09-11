@@ -19,26 +19,26 @@ export default function ArticlesPage() {
   const [articles, setArticles] = useState<Article[]>([])
   const [loading, setLoading] = useState(true)
 
-  // Fallback data for when database is not available
+  // Real articles data from LinkedIn posts
   const fallbackArticles: Article[] = [
     {
       id: 1,
-      title: "Building Authentic Brands in the Digital Age",
-      excerpt: "How to maintain brand authenticity while navigating the complex digital landscape.",
-      content: "In today's digital world, maintaining brand authenticity is more challenging than ever...",
-      featured_image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800",
-      published_date: "2024-02-01",
-      external_link: "https://example.com/article1"
+      title: "The Day I Realized Marketing Had Lost Its Soul",
+      excerpt: "It happened in a boardroom six years ago. We were celebrating hitting every KPI—engagement up 300%, conversion rates beating industry benchmarks, CAC down 40%. The CMO asked, 'But what did we actually build?' Silence. We'd optimized ourselves into irrelevance.",
+      content: "After 25 years in marketing, I've watched our industry transform from storytellers to spreadsheet warriors. We've traded purpose for performance metrics. We've become so obsessed with reaching everyone that we connect with no one. The future belongs to marketers who understand that authenticity isn't a strategy—it's a requirement.",
+      featured_image: "https://media.licdn.com/dms/image/v2/D5612AQHB_SSNttybDw/article-cover_image-shrink_720_1280/B56ZjF.dG9HkAQ-/0/1755668142957?e=2147483647&v=beta&t=6_st0Z86KBnqoi8OeKXb43ZjCDQRn8cfGzuvw_faVYY",
+      published_date: "2025-08-20",
+      external_link: "https://www.linkedin.com/pulse/day-i-realized-marketing-had-lost-its-soul-romi-chugh-lhmyc/?trackingId=NpXUIL9HVmPjLDIznXQeRw%3D%3D"
     },
     {
       id: 2,
-      title: "The Future of Marketing: Beyond Algorithms",
-      excerpt: "Exploring human-centered marketing approaches that go beyond data-driven strategies.",
-      content: "While algorithms and data analytics have revolutionized marketing...",
-      featured_image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
-      published_date: "2024-01-20",
-      external_link: "https://example.com/article2"
-    }
+      title: "The Metrics That Matter (And the Ones Destroying Your Brand)",
+      excerpt: "On Sunday morning, a startup founder I met at a cafe told me, 'We're getting 10000 likes per post, but no one knows what we stand for.' Sound familiar? We're drowning in metrics that tell us everything except what we need to know.",
+      content: "Your engagement rate doesn't measure trust. Your follower count doesn't equal influence. Your conversion rate doesn't capture loyalty. When you optimize for everyone, you inspire no one. Brands that matter don't just count things. They make things count.",
+      featured_image: "https://media.licdn.com/dms/image/v2/D5612AQFSxtaWpjHgAQ/article-cover_image-shrink_720_1280/B56ZjhO6gDHAAI-/0/1756125440865?e=2147483647&v=beta&t=JvTIvgfmKSqqDkUZZrw_Nx-9RxC25I1ybhILxDcfmVo",
+      published_date: "2025-08-26",
+      external_link: "https://www.linkedin.com/pulse/metrics-matter-ones-destroying-your-brand-romi-chugh-e1u6c/?trackingId=T7ZnQwtgRvifjLDTqnRP8g%3D%3D"
+    },
   ]
 
   useEffect(() => {

@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowRight, BookOpen, Camera, Palette, ChefHat } from 'lucide-react'
+import { ArrowRight, BookOpen, Camera, Palette, ChefHat, PenTool } from 'lucide-react'
 import Link from 'next/link'
 import Image from 'next/image'
 
@@ -31,7 +31,7 @@ export default function HomePage() {
                 <span className="gradient-text">Romi Chugh</span>
               </h1>
               <p className="text-xl lg:text-2xl text-neutral-600 mb-8 leading-relaxed">
-                A designer by heart, a brand man by passion and a marketer by common sense. 
+                Romi Dhanraj Chugh is a designer by heart, a brand man by passion and a marketer by common sense. 
                 An entrepreneur crazy enough to think he can change the world for better!
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
@@ -53,8 +53,8 @@ export default function HomePage() {
             >
               <div className="relative w-full h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
                 <Image
-                  src="/image.png"
-                  alt="Romi Chugh"
+                  src="/Romi1.png"
+                  alt="Romi Dhanraj Chugh"
                   fill
                   className="object-cover"
                   priority
@@ -84,15 +84,26 @@ export default function HomePage() {
             </h2>
             <div className="max-w-4xl mx-auto text-lg text-neutral-600 leading-relaxed space-y-6">
               <p>
-                I am a result oriented, marketeer, starter, senior management executive with a broad range of planning, 
+                He has spent over 25 years navigating the intersection of marketing, branding, and leadership. 
+                Through decades of building brands, leading teams, and serving clients across industries, he has 
+                developed a philosophy of authentic leadership that emphasises service over self-interest, meaning 
+                over metrics, and legacy over logos.
+              </p>
+              <p>
+                He is a result oriented marketer, starter, senior management executive with a broad range of planning, 
                 business creation and development skills, as well as strategic and conceptual expertise with demonstrated 
                 ability as a problem solver and go-getter.
               </p>
               <p>
-                My 25 years of building brands and leading teams have culminated in "The Marketer's Compass"—a philosophical 
+                His 25 years of building brands and leading teams have culminated in "The Marketer's Compass"—a philosophical 
                 guide for marketers who refuse to sacrifice authenticity for algorithms. Written for professionals seeking 
                 direction in a world of constant change, the book maps a journey toward purpose-driven leadership that creates 
                 lasting impact beyond metrics and quarterly results.
+              </p>
+              <p>
+                This represents the distillation of that journey—the failures that taught resilience, the successes that revealed 
+                what truly matters, and the daily decisions that shape character. It's an invitation for other leaders to develop their 
+                own compass and navigate toward their own version of true north.
               </p>
             </div>
           </motion.div>
@@ -139,7 +150,7 @@ export default function HomePage() {
             </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-8">
             {[
               {
                 title: 'Books',
@@ -154,6 +165,13 @@ export default function HomePage() {
                 icon: ArrowRight,
                 href: '/articles',
                 color: 'bg-green-100 text-green-600'
+              },
+              {
+                title: 'Podcasts',
+                description: 'The Sunday Podcast: Startup insights and entrepreneurship',
+                icon: PenTool,
+                href: '/podcasts',
+                color: 'bg-red-100 text-red-600'
               },
               {
                 title: 'Photography',

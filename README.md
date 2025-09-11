@@ -159,7 +159,7 @@ This project is private and proprietary to Romi Chugh.
 
 ## Contact
 
-For questions or support, contact Romi Chugh at [romi@example.com](mailto:romi@example.com).
+For questions or support, contact Romi Chugh at [romichugh@gmail.com](mailto:romichugh@gmail.com).
 
 ---
 

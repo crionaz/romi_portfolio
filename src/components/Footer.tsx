@@ -7,13 +7,13 @@ const Footer = () => {
         <div className="grid md:grid-cols-3 gap-8">
           {/* About Section */}
           <div>
-            <h3 className="text-xl font-bold text-white mb-4">Romi Chugh</h3>
+            <h3 className="text-xl font-bold text-white mb-4">Romi Dhanraj Chugh</h3>
             <p className="text-neutral-400 mb-4">
               Designer by heart, brand man by passion, and marketer by common sense. 
-              Building authentic brands for 25+ years.
+              Building authentic brands and leading purpose-driven marketing for 25+ years.
             </p>
             <div className="flex space-x-4">
-              <a href="mailto:romi@example.com" className="text-neutral-400 hover:text-primary-400 transition-colors">
+              <a href="mailto:romichugh@gmail.com" className="text-neutral-400 hover:text-primary-400 transition-colors">
                 <Mail className="h-5 w-5" />
               </a>
               <a href="https://linkedin.com/in/romichugh" className="text-neutral-400 hover:text-primary-400 transition-colors">
@@ -31,6 +31,7 @@ const Footer = () => {
             <ul className="space-y-2">
               <li><a href="/books" className="text-neutral-400 hover:text-white transition-colors">Books</a></li>
               <li><a href="/articles" className="text-neutral-400 hover:text-white transition-colors">Articles</a></li>
+              <li><a href="/podcasts" className="text-neutral-400 hover:text-white transition-colors">Podcasts</a></li>
               <li><a href="/photography" className="text-neutral-400 hover:text-white transition-colors">Photography</a></li>
               <li><a href="/my-stuffs" className="text-neutral-400 hover:text-white transition-colors">My Stuffs</a></li>
             </ul>
@@ -42,7 +43,7 @@ const Footer = () => {
             <p className="text-neutral-400 mb-4">
               Let's discuss marketing strategies, brand building, or just have a conversation about changing the world.
             </p>
-            <a href="mailto:romi@example.com" className="btn-primary inline-block">
+            <a href="mailto:romichugh@gmail.com" className="btn-primary inline-block">
               Contact Me
             </a>
           </div>

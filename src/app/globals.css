@@ -62,4 +62,13 @@
   .gradient-bg {
     @apply bg-gradient-to-br from-primary-50 via-white to-neutral-50;
   }
+  
+  .luxury-font {
+    font-family: 'Merriweather', 'ui-serif', Georgia, Cambria, "Times New Roman", Times, serif;
+    letter-spacing: -0.05em;
+  }
+  
+  .luxury-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5), 0 0 8px rgba(255,255,255,0.1);
+  }
 }
